@@ -4,11 +4,14 @@
 # name of the character.
 
 define e = Character("Eileen")
-
+image placeholder = "bg_placeholder.png"
 
 # The game starts here.
 
 label start:
+
+    jump gallerytest
+
     scene black
     $ mc_dir = "center"
 
@@ -56,3 +59,31 @@ label testim:
     show screen action_buttons
 
     jump testim2
+
+label gallerytest:
+    show placeholder
+    "asdfasdfdasf dsafadsf adsfasdf adfasdf adf asdf adfa dadf adfasdf asdd fasd asdf adfa dfa "
+    "asdfasdfdasf dsafadsf adsfasdf adfasdf adf asdf adfa dadf adfasdf asdd fasd asdf adfa dfa "
+    "asdfasdfdasf dsafadsf adsfasdf adfasdf adf asdf adfa dadf adfasdf asdd fasd asdf adfa dfa "
+    "asdfasdfdasf dsafadsf adsfasdf adfasdf adf asdf adfa dadf adfasdf asdd fasd asdf adfa dfa "
+    "asdfasdfdasf dsafadsf adsfasdf adfasdf adf asdf adfa dadf adfasdf asdd fasd asdf adfa dfa "
+
+    e "Unlocking CGs for testing."
+
+    $ unlock_cg(1)
+    e "CG 1 unlocked."
+
+    $ unlock_cg(2)
+    e "CG 2 unlocked."
+
+    menu:
+        "What would you like to do?"
+
+        "Run the gallery test again":
+            jump gallerytest
+
+        "Continue":
+            return
+
+
+
